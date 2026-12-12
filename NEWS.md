@@ -1,3 +1,12 @@
+# recountWorkflow 1.39.2
+
+BUG FIXES
+
+* Added `DT` to Suggests and load it before `regionReport::DESeq2Report()` in
+the vignette. `DT` is only a Suggests of `regionReport`, so it is not always
+installed, and the vignette failed to build on Bioconductor's R-universe
+without it.
+
 # recountWorkflow 1.39.1
 
 MINOR IMPROVEMENTS

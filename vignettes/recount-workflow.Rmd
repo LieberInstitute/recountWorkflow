@@ -88,7 +88,8 @@ if (!requireNamespace("BiocManager", quietly = TRUE)) {
 BiocManager::install(c(
     "recount", "GenomicRanges", "limma", "edgeR", "DESeq2",
     "regionReport", "clusterProfiler", "org.Hs.eg.db", "gplots",
-    "derfinder", "GenomicState", "bumphunter", "derfinderPlot", "sessioninfo"
+    "derfinder", "GenomicState", "bumphunter", "derfinderPlot", "sessioninfo",
+    "DT"
 ))
 ```
 
@@ -569,6 +570,8 @@ Having converted our `limma-voom` results to `DESeq2` results, we can now create
 
 ```{r "create_report", cache = !on.bioc, eval = !on.bioc, message = FALSE, warning = FALSE, results = "hide"}
 library("regionReport")
+## DESeq2Report() needs DT for the interactive tables in the report
+library("DT")
 ## This takes about 20 minutes to run
 report <- DESeq2Report(dds,
     project = "SRP045638 gene results with limma-voom",
