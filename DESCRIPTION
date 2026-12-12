@@ -49,6 +49,7 @@ Suggests:
     rmarkdown
 NeedsCompilation: no
 Workflow: true
-URL: https://github.com/LieberInstitute/recountWorkflow
-BugReports: https://support.bioconductor.org/t/recountWorkflow/
+URL: https://github.com/LieberInstitute/recountWorkflow,
+    https://research.libd.org/recountWorkflow/
+BugReports: https://support.bioconductor.org/tag/recountWorkflow
 RoxygenNote: 7.2.3
