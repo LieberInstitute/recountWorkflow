@@ -1,8 +1,8 @@
 Package: recountWorkflow
 Title: recount workflow: accessing over 70,000 human RNA-seq samples with
     Bioconductor
-Version: 1.38.0
-Date: 2024-05-21
+Version: 1.38.1
+Date: 2026-12-12
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"),
     email = "lcolladotor@gmail.com"), person("Abhinav", "Nellore", role = "ctb",
     email = "anellore@gmail.com"), person(c("Andrew", "E."), "Jaffe",
@@ -43,12 +43,14 @@ Imports:
 Suggests:
     BiocStyle,
     BiocWorkflowTools,
+    DT,
     knitr,
     magick,
     sessioninfo,
     rmarkdown
 NeedsCompilation: no
 Workflow: true
-URL: https://github.com/LieberInstitute/recountWorkflow
-BugReports: https://support.bioconductor.org/t/recountWorkflow/
+URL: https://github.com/LieberInstitute/recountWorkflow,
+    https://research.libd.org/recountWorkflow/
+BugReports: https://support.bioconductor.org/tag/recountWorkflow
 RoxygenNote: 7.2.3

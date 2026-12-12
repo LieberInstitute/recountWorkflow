@@ -1,3 +1,30 @@
+# recountWorkflow 1.38.1
+
+MINOR IMPROVEMENTS
+
+* Updated the GitHub Actions workflow with `biocthis::use_bioc_github_action()`
+from `biocthis` version 1.25.24, keeping the lines specific to `recountWorkflow`.
+* Added the R-universe GitHub Actions workflow with
+`biocthis::use_bioc_runiverse_action()`. It runs the same build, check, and
+`BiocCheck` steps that R-universe runs for Bioconductor packages. The `README`
+now has two R-universe badges: one for the Bioconductor R-universe checks at
+<https://bioc.r-universe.dev/recountWorkflow> and one for the results of this workflow.
+* The `URL` field of `DESCRIPTION` and `_pkgdown.yml` now include the URL of
+the documentation website, as `pkgdown::check_pkgdown()` requires. `BugReports`
+and the links to the Bioconductor support site now use the
+`https://support.bioconductor.org/tag/recountWorkflow` format.
+* The GitHub Actions workflow of the `RELEASE_3_24` branch checks the package
+with Bioconductor 3.24.
+* These changes were backported from `recountWorkflow` versions 1.39.1 and
+1.39.2 in Bioconductor devel.
+
+BUG FIXES
+
+* Added `DT` to Suggests and load it before `regionReport::DESeq2Report()` in
+the vignette. `DT` is only a Suggests of `regionReport`, so it is not always
+installed, and the vignette failed to build on Bioconductor's R-universe
+without it.
+
 # recountWorkflow 1.29.2
 
 SIGNIFICANT USER-VISIBLE CHANGES
