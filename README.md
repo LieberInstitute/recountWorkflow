@@ -11,6 +11,8 @@ stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://
 status](http://www.bioconductor.org/shields/build/release/workflows/recountWorkflow.svg)](https://bioconductor.org/checkResults/release/workflows-LATEST/recountWorkflow)
 [![Bioc devel
 status](http://www.bioconductor.org/shields/build/devel/workflows/recountWorkflow.svg)](https://bioconductor.org/checkResults/devel/workflows-LATEST/recountWorkflow)
+[![R-universe
+checks](https://bioc.r-universe.dev/recountWorkflow/badges/checks)](https://bioc.r-universe.dev/recountWorkflow)
 [![Bioc downloads
 rank](https://bioconductor.org/shields/downloads/release/recountWorkflow.svg)](http://bioconductor.org/packages/stats/workflows/recountWorkflow/)
 [![Bioc
@@ -23,6 +25,7 @@ dependencies](https://bioconductor.org/shields/dependencies/release/recountWorkf
 coverage](https://codecov.io/gh/LieberInstitute/recountWorkflow/branch/devel/graph/badge.svg)](https://codecov.io/gh/LieberInstitute/recountWorkflow?branch=devel)
 [![R build
 status](https://github.com/LieberInstitute/recountWorkflow/actions/workflows/check-bioc.yml/badge.svg)](https://github.com/LieberInstitute/recountWorkflow/actions/workflows/check-bioc.yml)
+[![r-universe](https://github.com/LieberInstitute/recountWorkflow/actions/workflows/r-universe.yml/badge.svg)](https://github.com/LieberInstitute/recountWorkflow/actions/workflows/r-universe.yml)
 [![GitHub
 issues](https://img.shields.io/github/issues/LieberInstitute/recountWorkflow)](https://github.com/LieberInstitute/recountWorkflow/issues)
 [![GitHub
