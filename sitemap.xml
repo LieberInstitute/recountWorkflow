@@ -1,14 +1,14 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/CODE_OF_CONDUCT.html</loc></url>
-<url><loc>/CONTRIBUTING.html</loc></url>
-<url><loc>/SUPPORT.html</loc></url>
-<url><loc>/articles/index.html</loc></url>
-<url><loc>/articles/recount-workflow.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
-<url><loc>/reference/recountWorkflow-package.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/404.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/CODE_OF_CONDUCT.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/CONTRIBUTING.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/SUPPORT.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/articles/index.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/articles/recount-workflow.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/authors.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/index.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/news/index.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/reference/index.html</loc></url>
+<url><loc>https://research.libd.org/recountWorkflow/reference/recountWorkflow-package.html</loc></url>
 </urlset>
 
