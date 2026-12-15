@@ -32,7 +32,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">recountWorkflow</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.39.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">1.39.3</span>
       </span>
     </div>
 
@@ -132,7 +132,7 @@ USA<br><small class="dont-index">Source: <a href="https://github.com/LieberInsti
     
 <p><strong>R version</strong>: R version 4.6.2 (2026-10-29)</p>
 <p><strong>Bioconductor version</strong>: 3.24</p>
-<p><strong>Package</strong>: 1.39.2</p>
+<p><strong>Package</strong>: 1.39.3</p>
 <div class="section level2">
 <h2 id="introduction">Introduction<a class="anchor" aria-label="anchor" href="#introduction"></a>
 </h2>
@@ -581,7 +581,7 @@ SRP045638.</p>
 <span><span class="kw">if</span> <span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/files.html" class="external-link">file.exists</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP045638"</span>, <span class="st">"rse_gene.Rdata"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span>
 <span>    <span class="fu"><a href="https://leekgroup.github.io/recount/reference/download_study.html" class="external-link">download_study</a></span><span class="op">(</span><span class="st">"SRP045638"</span>, type <span class="op">=</span> <span class="st">"rse-gene"</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-14 03:45:23 downloading file rse_gene.Rdata to</span></span>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:46:38 downloading file rse_gene.Rdata to</span></span>
 <span><span class="co">## <span style="color: #0000BB;">SRP045638</span></span></span></code></pre>
 <div class="sourceCode" id="cb16"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Check that the file was downloaded</span></span>
@@ -814,8 +814,8 @@ slot.</p>
 <div class="sourceCode" id="cb55"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Add the predictions</span></span>
 <span><span class="va">rse_gene</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://leekgroup.github.io/recount/reference/add_predictions.html" class="external-link">add_predictions</a></span><span class="op">(</span><span class="va">rse_gene</span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-14 03:45:27 downloading the predictions to</span></span>
-<span><span class="co">##   <span style="color: #0000BB;">/tmp/Rtmp0Fur3L/PredictedPhenotypes_v0.0.06.rda</span></span></span></code></pre>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:46:41 downloading the predictions to</span></span>
+<span><span class="co">##   <span style="color: #0000BB;">/tmp/RtmptPk1TX/PredictedPhenotypes_v0.0.06.rda</span></span></span></code></pre>
 <pre><code><span><span class="co">## Loading objects:</span></span>
 <span><span class="co">##   PredictedPhenotypes</span></span></code></pre>
 <div class="sourceCode" id="cb58"><pre class="downlit sourceCode r">
@@ -1311,7 +1311,7 @@ constructed for the gene analysis, explore the data (Figure1
 <span><span class="kw">if</span> <span class="op">(</span><span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/files.html" class="external-link">file.exists</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP045638"</span>, <span class="st">"rse_exon.Rdata"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span> <span class="op">{</span></span>
 <span>    <span class="fu"><a href="https://leekgroup.github.io/recount/reference/download_study.html" class="external-link">download_study</a></span><span class="op">(</span><span class="st">"SRP045638"</span>, type <span class="op">=</span> <span class="st">"rse-exon"</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-14 03:48:27 downloading file rse_exon.Rdata to <span style="color: #0000BB;">SRP045638</span></span></span></code></pre>
+<pre><code><span><span class="co">## <span style="color: #00BBBB;">ℹ</span> 2026-12-15 05:51:00 downloading file rse_exon.Rdata to <span style="color: #0000BB;">SRP045638</span></span></span></code></pre>
 <div class="sourceCode" id="cb100"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">## Load the data</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/load.html" class="external-link">load</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/file.path.html" class="external-link">file.path</a></span><span class="op">(</span><span class="st">"SRP045638"</span>, <span class="st">"rse_exon.Rdata"</span><span class="op">)</span><span class="op">)</span></span>
@@ -1772,8 +1772,8 @@ with <code>GenomicState</code>.</p>
 <span>    <span class="va">regions_resized</span>,</span>
 <span>    <span class="va">gs_gencode_v25_hg38</span><span class="op">$</span><span class="va">fullGenome</span></span>
 <span><span class="op">)</span></span></code></pre></div>
-<pre><code><span><span class="co">## 2026-12-14 03:49:33.409513 annotateRegions: counting</span></span></code></pre>
-<pre><code><span><span class="co">## 2026-12-14 03:49:33.569175 annotateRegions: annotating</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 05:52:20.090906 annotateRegions: counting</span></span></code></pre>
+<pre><code><span><span class="co">## 2026-12-15 05:52:20.265714 annotateRegions: annotating</span></span></code></pre>
 <p>We can finally use <code><a href="https://leekgroup.github.io/derfinderPlot/reference/plotRegionCoverage.html" class="external-link">plotRegionCoverage()</a></code> to visualize the
 top 10 regions coloring by whether they are prenatal or postnatal
 samples. Known exons are shown in dark blue, introns in light blue.</p>
@@ -1853,7 +1853,7 @@ available via Bioconductor at <a href="http://bioconductor.org/help/workflows/" 
 <code class="sourceCode R"><span><span class="co">## Time for reproducing this workflow, in minutes</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/Round.html" class="external-link">round</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/proc.time.html" class="external-link">proc.time</a></span><span class="op">(</span><span class="op">)</span><span class="op">[</span><span class="fl">3</span><span class="op">]</span> <span class="op">/</span> <span class="fl">60</span>, <span class="fl">1</span><span class="op">)</span></span></code></pre></div>
 <pre><code><span><span class="co">## elapsed </span></span>
-<span><span class="co">##     4.5</span></span></code></pre>
+<span><span class="co">##     6.2</span></span></code></pre>
 <div class="sourceCode" id="cb167"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/options.html" class="external-link">options</a></span><span class="op">(</span>width <span class="op">=</span> <span class="fl">100</span><span class="op">)</span></span>
 <span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="st"><a href="https://sessioninfo.r-lib.org" class="external-link">"sessioninfo"</a></span><span class="op">)</span></span>
@@ -1868,7 +1868,7 @@ available via Bioconductor at <a href="http://bioconductor.org/help/workflows/" 
 <span><span class="co">##  collate  en_US.UTF-8</span></span>
 <span><span class="co">##  ctype    en_US.UTF-8</span></span>
 <span><span class="co">##  tz       UTC</span></span>
-<span><span class="co">##  date     2026-12-14</span></span>
+<span><span class="co">##  date     2026-12-15</span></span>
 <span><span class="co">##  pandoc   3.14 @ /usr/bin/ (via rmarkdown)</span></span>
 <span><span class="co">##  quarto   1.10.19 @ /usr/local/bin/quarto</span></span>
 <span><span class="co">## </span></span>
@@ -1924,7 +1924,7 @@ available via Bioconductor at <a href="http://bioconductor.org/help/workflows/" 
 <span><span class="co">##  DelayedArray           0.40.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  derfinder            * 1.48.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  derfinderHelper        1.48.0     <span style="color: #555555;">2026-11-23</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
-<span><span class="co">##  derfinderPlot        * 1.49.3     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/derfinderPlot@bec3063)</span></span></span>
+<span><span class="co">##  derfinderPlot        * 1.49.4     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/derfinderPlot@31b7e17)</span></span></span>
 <span><span class="co">##  desc                   1.4.3      <span style="color: #555555;">2023-12-10</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  DESeq2               * 1.54.1     <span style="color: #555555;">2026-12-02</span> <span style="color: #555555;">[1]</span> <span style="color: #555555;">Bioconductor 3.24 (R 4.6.2)</span></span></span>
 <span><span class="co">##  dichromat              2.0-1      <span style="color: #555555;">2026-07-22</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
@@ -2036,9 +2036,9 @@ available via Bioconductor at <a href="http://bioconductor.org/help/workflows/" 
 <span><span class="co">##  Rcpp                   1.1.2      <span style="color: #555555;">2026-07-05</span> <span style="color: #555555;">[2]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  RCurl                  1.98-1.20  <span style="color: #555555;">2026-08-21</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  readr                  2.2.0      <span style="color: #555555;">2026-02-19</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  recount              * 1.41.3     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/recount@2647aa7)</span></span></span>
+<span><span class="co">##  recount              * 1.41.4     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/recount@0cada14)</span></span></span>
 <span><span class="co">##  RefManageR             1.4.0      <span style="color: #555555;">2022-09-30</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
-<span><span class="co">##  regionReport         * 1.49.2     <span style="color: #555555;">2026-12-14</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/regionReport@455deb2)</span></span></span>
+<span><span class="co">##  regionReport         * 1.49.3     <span style="color: #555555;">2026-12-15</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">Github (leekgroup/regionReport@8115340)</span></span></span>
 <span><span class="co">##  rentrez                1.2.4      <span style="color: #555555;">2025-06-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  reshape2               1.4.5      <span style="color: #555555;">2025-11-12</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
 <span><span class="co">##  restfulr               0.0.17     <span style="color: #555555;">2026-06-11</span> <span style="color: #555555;">[1]</span> <span style="color: #BB00BB; font-weight: bold;">RSPM (R 4.6.0)</span></span></span>
