@@ -1,3 +1,10 @@
+# recountWorkflow 1.38.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `recountWorkflow`.
+
 # recountWorkflow 1.38.1
 
 MINOR IMPROVEMENTS

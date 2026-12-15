@@ -1,12 +1,14 @@
 Package: recountWorkflow
 Title: recount workflow: accessing over 70,000 human RNA-seq samples with
     Bioconductor
-Version: 1.38.1
-Date: 2026-12-12
+Version: 1.38.2
+Date: 2026-12-15
 Authors@R: c(person("Leonardo", "Collado-Torres", role = c("aut", "cre"),
     email = "lcolladotor@gmail.com"), person("Abhinav", "Nellore", role = "ctb",
     email = "anellore@gmail.com"), person(c("Andrew", "E."), "Jaffe",
-    role = "ctb", email = "andrew.jaffe@libd.org"))
+    role = "ctb", email = "andrew.jaffe@libd.org"),
+    person("Nicholas", "Eagles", role = "ctb",
+    email = "nickeagles77@gmail.com", comment = c(ORCID = "0000-0002-9808-5254")))
 Description: The recount2 resource is composed of over 70,000 uniformly
     processed human RNA-seq samples spanning TCGA and SRA, including GTEx. The
     processed data can be accessed via the recount2 website and the recount 
@@ -53,4 +55,4 @@ Workflow: true
 URL: https://github.com/LieberInstitute/recountWorkflow,
     https://research.libd.org/recountWorkflow/
 BugReports: https://support.bioconductor.org/tag/recountWorkflow
-RoxygenNote: 7.2.3
+Config/roxygen2/version: 8.1.2

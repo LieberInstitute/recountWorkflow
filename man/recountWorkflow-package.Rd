@@ -12,17 +12,24 @@ The recount2 resource is composed of over 70,000 uniformly processed human RNA-s
 Useful links:
 \itemize{
   \item \url{https://github.com/LieberInstitute/recountWorkflow}
-  \item Report bugs at \url{https://support.bioconductor.org/t/recountWorkflow/}
+  \item \url{https://research.libd.org/recountWorkflow/}
+  \item Report bugs at \url{https://support.bioconductor.org/tag/recountWorkflow}
 }
 
 }
 \author{
 \strong{Maintainer}: Leonardo Collado-Torres \email{lcolladotor@gmail.com}
 
+Authors:
+\itemize{
+  \item Leonardo Collado-Torres \email{lcolladotor@gmail.com}
+}
+
 Other contributors:
 \itemize{
   \item Abhinav Nellore \email{anellore@gmail.com} [contributor]
   \item Andrew E. Jaffe \email{andrew.jaffe@libd.org} [contributor]
+  \item Nicholas Eagles \email{nickeagles77@gmail.com} (\href{https://orcid.org/0000-0002-9808-5254}{ORCID}) [contributor]
 }
 
 }
